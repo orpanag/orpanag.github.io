@@ -17,8 +17,8 @@ Education
 * M.S. in Jekyll, GitHub University, 2014
 * B.S. in GitHub, GitHub University, 2012
 -->
-Ph.D. in Epidemiology, University of Ioannina School of Medicine, 2015
-M.D, University of Ioannina School of Medicine, 2009
+* Ph.D. in Epidemiology, University of Ioannina School of Medicine, 2015
+* M.D, University of Ioannina School of Medicine, 2009
 
 Work experience
 ======
