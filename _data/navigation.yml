@@ -7,13 +7,13 @@
 # NOTE that only one of the CV options should be selected, the first is for the
 #      Markdown formatted page while the second is generated using JSON.
 
-main:  
-  #- title: "CV"
-    #url: /cv/
-    
+main:      
   - title: "Resume"
     url: /cv/
-  
+
+  - title: "CV"
+    url: /files/CV_OrestisPanagiotou_FDA_Dec2026.pdf
+
   - title: "Publications"
     url: /publications/
 
