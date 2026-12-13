@@ -1,6 +1,7 @@
 ---
 layout: archive
-title: "CV"
+<!-- title: "CV"-->
+title: “Resume”
 permalink: /cv/
 author_profile: true
 redirect_from:
@@ -11,9 +12,13 @@ redirect_from:
 
 Education
 ======
+<!--
 * Ph.D in Version Control Theory, GitHub University, 2018 (expected)
 * M.S. in Jekyll, GitHub University, 2014
 * B.S. in GitHub, GitHub University, 2012
+-->
+Ph.D. in Epidemiology, University of Ioannina School of Medicine, 2015
+M.D, University of Ioannina School of Medicine, 2009
 
 Work experience
 ======
