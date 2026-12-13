@@ -1,5 +1,6 @@
 ---
 permalink: /
+<!-- title: Academic Pages is a ready-to-fork GitHub Pages template for academic personal websites --> 
 title: About
 author_profile: true
 redirect_from: 
@@ -13,7 +14,7 @@ This is the front page of a website that is powered by the [Academic Pages templ
 
  You can fork [this template](https://github.com/academicpages/academicpages.github.io) right now, modify the configuration and Markdown files, add your own PDFs and other content, and have your own site for free, with no ads!
  -->
-I am physician-scientist with over 15 years of cross-sector experience in academic (Brown University), research (intramural NIH), and regulatory (FDA) settings. 
+I am physician-scientist with over 15 years of experience in multiple sectors including academic (Brown University), research (intramural NIH), and regulatory (FDA) settings. 
 
 A data-driven personal website
 ======
