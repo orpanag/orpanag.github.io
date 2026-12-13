@@ -157,7 +157,7 @@
 
   img {
     max-width: 500px;
-    border-radius: 30%;
+    border-radius: 50%;
 
     @include breakpoint($large) {
       padding: 5px;
