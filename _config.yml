@@ -9,7 +9,7 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Orestis Panagiotou, M.D., Ph.D."
+title                    : "Orestis Panagiotou"
 title_separator          : "-"
 name                     : &name "Orestis Panagiotou"
 description              : &description "Epidemiology, RWE, Medical Products Regulation"   # Update this with a general description of your site, this is the default if not overridden by a page
@@ -24,7 +24,7 @@ repository               : "orpanag/orpanag.github.io"
 author:
   # Biographic information
   avatar           : "IMG_5607.jpeg"
-  name             : "Orestis Panagiotou"
+  name             : "Orestis Panagiotou, M.D., Ph.D."
   pronouns         : # example: "she/her"  
   bio              : "Senior Epidemiologist @ U.S. FDA"
   location         : "United States"
