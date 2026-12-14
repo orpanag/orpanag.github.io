@@ -42,8 +42,7 @@ Work experience
   * Duties included: 
 
 * 10/2025 - 09/2026: Senior Advisor 
-  * 
-  * Duties included: Tagging issues
+  * CBER
 
 * 02/2024 - 10/2025: Senior Epidemiologist 
   * OCEA, CDRH
@@ -51,7 +50,10 @@ Work experience
 * 02/2024 - 10/2025: Senior Epidemiologist 
   * OCEA, CDRH
  
-* 01/2022 - 10/2025: Senior Epidemiologist 
+* 01/2022 - 02/2024: Senior Epidemiologist 
+  * OSE, CDER
+
+* 07/2016 - 01/2022: Senior Epidemiologist 
   * OSE, CDER
     
 Skills
