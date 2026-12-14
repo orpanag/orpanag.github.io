@@ -12,7 +12,7 @@ author_profile: true
 
 {% include base_path %}
 
-New style rendering if publication categories are defined
+<!-- New style rendering if publication categories are defined
 {% if site.publication_category %}
   {% for category in site.publication_category  %}
     {% assign title_shown = false %}
@@ -32,43 +32,47 @@ New style rendering if publication categories are defined
     {% include archive-single.html %}
   {% endfor %}
 {% endif %}
+-->
 
 
-<h2>2026</h2>
+<!-- The code below changes the outline of the page to add citations manually --> 
+<div class="manual-publications">
 
-<ol>
-  <li>
-    <strong>Research Paper Title One</strong><br>
-    Your Name, Coauthor One, Coauthor Two.<br>
-    <em>Journal of Research, 2026.</em><br>
-    <a href="https://publisher-website.com/article-one"
-       target="_blank"
-       rel="noopener noreferrer">Publisher Website</a>
-  </li>
-</ol>
+  <h2>2026</h2>
+  <ol>
+    <li>
+      <strong>Building a national real-world evidence infrastructure: coordinating an ecosystem with semantic governance, complementary data assets, and linkage.
+</strong><br>
+      Pappas G, Gressler LE, Yogurtcu ON, <strong>Panagiotou OA</strong>, Skapik J, Tcheng JE, Goodney PP, Resnic FS, Hu Y, Lyu HG, Wood WA, Chang SH, Fan C, Poulose B, Sedrakyan A.<br>
+      <em>JAMIA Open, 2026.</em><br>
+      <a href="https://publisher-website.com/article-one"
+         target="_blank"
+         rel="noopener noreferrer">Publisher Website</a>
+    </li>
+  </ol>
 
-<h2>2025</h2>
+  <h2>2025</h2>
+  <ol>
+    <li>
+      <strong>Research Paper Title Two</strong><br>
+      Coauthor One, Your Name.<br>
+      <em>International Conference, 2025.</em><br>
+      <a href="https://publisher-website.com/article-two"
+         target="_blank"
+         rel="noopener noreferrer">Publisher Website</a>
+    </li>
+  </ol>
 
-<ol>
-  <li>
-    <strong>Research Paper Title Two</strong><br>
-    Coauthor One, Your Name.<br>
-    <em>International Conference, 2025.</em><br>
-    <a href="https://publisher-website.com/article-two"
-       target="_blank"
-       rel="noopener noreferrer">Publisher Website</a>
-  </li>
-</ol>
+  <h2>2024</h2>
+  <ol>
+    <li>
+      <strong>Research Paper Title Three</strong><br>
+      Your Name, Coauthor Two.<br>
+      <em>Research Journal, 2024.</em><br>
+      <a href="https://publisher-website.com/article-three"
+         target="_blank"
+         rel="noopener noreferrer">Publisher Website</a>
+    </li>
+  </ol>
 
-<h2>2024</h2>
-
-<ol>
-  <li>
-    <strong>Research Paper Title Three</strong><br>
-    Your Name, Coauthor Two.<br>
-    <em>Research Journal, 2024.</em><br>
-    <a href="https://publisher-website.com/article-three"
-       target="_blank"
-       rel="noopener noreferrer">Publisher Website</a>
-  </li>
-</ol>
+</div>
