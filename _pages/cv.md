@@ -21,6 +21,7 @@ Education
 
 Work experience
 ======
+<!--
 * Spring 2024: Academic Pages Collaborator
   * GitHub University
   * Duties includes: Updates and improvements to template
@@ -35,7 +36,24 @@ Work experience
   * GitHub University
   * Duties included: Tagging issues
   * Supervisor: Professor Git
-  
+  -->
+* 09/2026 - Now: Senior Epidemiologist
+  * Office of Surveillance and Epidemiology, CBER, FDA
+  * Duties included: 
+
+* 10/2025 - 09/2026: Senior Advisor 
+  * 
+  * Duties included: Tagging issues
+
+* 02/2024 - 10/2025: Senior Epidemiologist 
+  * OCEA, CDRH
+
+* 02/2024 - 10/2025: Senior Epidemiologist 
+  * OCEA, CDRH
+ 
+* 01/2022 - 10/2025: Senior Epidemiologist 
+  * OSE, CDER
+    
 Skills
 ======
 * Skill 1
