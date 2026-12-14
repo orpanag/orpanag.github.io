@@ -1,5 +1,5 @@
 ---
-title: “Building a national real-world evidence infrastructure - coordinating an ecosystem with”
+title: Building a national real-world evidence infrastructure - coordinating an ecosystem with semantic governance, complementary data assets, and linkage
 collection: publications
 category: manuscripts
 permalink: /publication/2009-10-01-paper-title-number-1
