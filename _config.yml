@@ -30,7 +30,7 @@ author:
   location         : "United States"
   employer         : "CBER | FDA"
   uri              : # URL
-  email            : "orpanag[at]gmail.com" 
+  #email            : "orpanag@gmail.com" 
 
   # Academic websites
   #academia         : # URL
