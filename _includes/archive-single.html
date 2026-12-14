@@ -47,7 +47,6 @@
         {% endif %}
 
 <!-- Remove excerpt section
-
     {% if post.excerpt and site.read_more != 'enabled' %}
     <div class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify }}</div>
     {% elsif post.excerpt and site.read_more == 'enabled' %}
@@ -57,9 +56,9 @@
 
     {% include /components/citations.html
         citation=post.citation
-        <!-- paperurl=post.paperurl
+        paperurl=post.paperurl
         slidesurl=post.slidesurl
-        bibtexurl=post.bibtexurl -->
+        bibtexurl=post.bibtexurl
     %}    
     
   </article>
