@@ -12,7 +12,9 @@ author_profile: true
 
 {% include base_path %}
 
-<!-- New style rendering if publication categories are defined -->
+<!-- SKIP this loop; instead add publications manually in html
+
+New style rendering if publication categories are defined
 {% if site.publication_category %}
   {% for category in site.publication_category  %}
     {% assign title_shown = false %}
@@ -33,5 +35,43 @@ author_profile: true
   {% endfor %}
 {% endif %}
 
+-->
+
+
+
+<h2>2026</h2>
+
+<ol>
+  <li>
+    <strong>Research Paper Title One</strong><br>
+    Your Name, Coauthor One, Coauthor Two.<br>
+    <em>Journal of Research, 2026.</em><br>
+    <a href="https://doi.org/10.xxxx/xxxxx">DOI</a> |
+    <a href="/files/paper-one.pdf">PDF</a>
+  </li>
+</ol>
+
+<h2>2025</h2>
+
+<ol>
+  <li>
+    <strong>Research Paper Title Two</strong><br>
+    Coauthor One, Your Name.<br>
+    <em>International Conference, 2025.</em><br>
+    <a href="https://doi.org/10.xxxx/yyyyy">DOI</a> |
+    <a href="/files/paper-two.pdf">PDF</a>
+  </li>
+</ol>
+
+<h2>2024</h2>
+
+<ol>
+  <li>
+    <strong>Research Paper Title Three</strong><br>
+    Your Name, Coauthor Two.<br>
+    <em>Research Journal, 2024.</em><br>
+    <a href="/files/paper-three.pdf">PDF</a>
+  </li>
+</ol>
 
 
