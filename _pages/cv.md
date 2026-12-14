@@ -19,7 +19,7 @@ Education
 * Ph.D. in Epidemiology, University of Ioannina School of Medicine, 2015
 * M.D, University of Ioannina School of Medicine, 2009
 
-Work experience
+Professional Experience
 ======
 <!--
 * Spring 2024: Academic Pages Collaborator
