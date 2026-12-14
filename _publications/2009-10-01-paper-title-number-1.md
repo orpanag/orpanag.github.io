@@ -1,11 +1,11 @@
 ---
-title: "Paper Title Number 1"
+title: "Building a national real-world evidence infrastructure: coordinating an ecosystem with semantic governance, complementary data assets, and linkage."
 collection: publications
 category: manuscripts
-permalink: /publication/2009-10-01-paper-title-number-1
-excerpt: 'This paper is about the number 1. The number 2 is left for future work.'
+<!-- permalink: /publication/2009-10-01-paper-title-number-1 -->
+<!--excerpt: 'This paper is about the number 1. The number 2 is left for future work.' -->
 date: 2009-10-01
-venue: 'Journal 1'
+venue: 'JAMIA Open'
 slidesurl: 'https://academicpages.github.io/files/slides1.pdf'
 paperurl: 'https://academicpages.github.io/files/paper1.pdf'
 bibtexurl: 'https://academicpages.github.io/files/bibtex1.bib'
