@@ -37,23 +37,23 @@ Work experience
   * Duties included: Tagging issues
   * Supervisor: Professor Git
   -->
-* 09/2026 - Now: Senior Epidemiologist
+* 09/2026 — Now: Senior Epidemiologist
   * Office of Surveillance and Epidemiology, CBER, FDA
   * Duties included: 
 
-* 10/2025 - 09/2026: Senior Advisor 
+* 10/2025 — 09/2026: Senior Advisor 
   * CBER
 
-* 02/2024 - 10/2025: Senior Epidemiologist 
+* 02/2024 — 10/2025: Senior Epidemiologist 
   * OCEA, CDRH
 
-* 02/2024 - 10/2025: Senior Epidemiologist 
+* 02/2024 — 10/2025: Senior Epidemiologist 
   * OCEA, CDRH
  
-* 01/2022 - 02/2024: Senior Epidemiologist 
+* 01/2022 — 02/2024: Senior Epidemiologist 
   * OSE, CDER
 
-* 07/2016 - 01/2022: Senior Epidemiologist 
+* 07/2016 — 01/2022: Senior Epidemiologist 
   * OSE, CDER
     
 Skills
