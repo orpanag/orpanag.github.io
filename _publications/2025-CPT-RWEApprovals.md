@@ -1,5 +1,5 @@
 ---
-title: "Real-World Evidence in New Drug and Biologics License Application Approvals During Fiscal Years 2020-2022."
+title: "Real-World Evidence in New Drug and Biologics License Application Approvals During Fiscal Years 2020-2022"
 collection: publications
 category: manuscripts
 permalink: /publication/2010-10-01-paper-title-number-2
