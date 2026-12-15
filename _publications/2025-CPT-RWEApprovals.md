@@ -7,7 +7,7 @@ excerpt: 'This paper is about the number 2. The number 3 is left for future work
 date: 2025-01-01
 venue: 'Clin Pharmacol Ther'
 slidesurl: 'https://academicpages.github.io/files/slides2.pdf'
-paperurl: '[https://academicpages.github.io/files/paper2.pdf](https://ascpt.onlinelibrary.wiley.com/doi/10.1002/cpt.3688)'
+paperurl: 'https://ascpt.onlinelibrary.wiley.com/doi/10.1002/cpt.3688'
 citation: 'Innes GK, Smith KA, Kuzucan A, Li J, Rivera D, <strong>Panagiotou OA</strong>, Concato J. Real-World Evidence in New Drug and Biologics License Application Approvals During Fiscal Years 2020-2022. <i>Clin Pharmacol Ther</i>. 2025;118(1):85-89. doi: 10.1002/cpt.3688. PMID: 40276902'
 ---
 
