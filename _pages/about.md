@@ -16,6 +16,18 @@ This is the front page of a website that is powered by the [Academic Pages templ
  -->
 I am physician-scientist with over 15 years of experience in multiple sectors including academic (Brown University), research (intramural NIH), and regulatory (FDA) settings. 
 
+Academia
+======
+Brown University
+
+Research
+======
+National Cancer Institute
+
+Regulatory
+======
+FDA
+
 <!--
 A data-driven personal website
 ======
