@@ -53,8 +53,8 @@ Professional Experience
 * `01/2022` — `02/2024`: Senior Epidemiologist 
   * OSE, CDER
 
-* `07/2016` — `01/2022`: Senior Epidemiologist 
-  * OSE, CDER
+* `07/2016` — `01/2022`: Assistant Professor
+  * Brown University School of Public Health
     
 Skills
 ======
