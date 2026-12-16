@@ -14,7 +14,7 @@ This is the front page of a website that is powered by the [Academic Pages templ
 
  You can fork [this template](https://github.com/academicpages/academicpages.github.io) right now, modify the configuration and Markdown files, add your own PDFs and other content, and have your own site for free, with no ads!
  -->
-I am physician-scientist with over 15 years of experience in multiple sectors including academic (Brown University), research (intramural NIH), and regulatory (FDA) settings. 
+I am accomplished physician-scientist with over 15 years of documented experience in clinical epidemiology, biostatistics, HEOR, and medical products regulations in <b>multiple sectors</b>, including academia (Brown University), research institutions (intramural NIH), and regulatory agencies (FDA). My expertise involves the design and analysis of observational (non-interventional) studies, clinical trials, and use of RWD/RWE to study the safety and effectiveness of drugs, biologics, and medical devices.
 
 Academia
 ======
