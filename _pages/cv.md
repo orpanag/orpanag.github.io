@@ -55,6 +55,9 @@ Professional Experience
 
 * `07/2016` — `01/2022`: Assistant Professor
   * Brown University School of Public Health
+ 
+* `01/2013` — `06/2016`: Post-doctoral Fellow
+  * Division of Cancer Epidemiology and Genetics, National Cancer Institute 
     
 Skills
 ======
