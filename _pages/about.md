@@ -14,7 +14,7 @@ This is the front page of a website that is powered by the [Academic Pages templ
 
  You can fork [this template](https://github.com/academicpages/academicpages.github.io) right now, modify the configuration and Markdown files, add your own PDFs and other content, and have your own site for free, with no ads!
  -->
-I am accomplished physician-scientist with over 15 years of documented experience in clinical epidemiology, biostatistics, HEOR, and medical products regulations in <b>multiple sectors</b>. My professional experience spans across academia (Brown University, University of Ioannina), research organizations (intramural NIH), and regulatory agencies (FDA's). 
+I am accomplished physician-scientist with over 15 years of documented experience in clinical epidemiology, biostatistics, HEOR, and regulatory science in <b>multiple sectors</b>. My professional experience spans across academia (Brown University, University of Ioannina), research organizations (intramural NIH), and regulatory agencies (FDA's). 
 <br></br>
 I am a recognized expert in the design, analysis, and synthesis of observational (non-interventional) studies and clinical trials with a special focus on the use of advanced causal inference methodologies and RWD for research and regulatory purposes. Having worked as a Senior Epidemiologist and Advisor in all three of FDA's medical product Centers (CDER, CBER, FDA) since 2022, I have specialized in the use RWD to generate regulatory-grade RWE for the safety and effectiveness of products including drugs, biologics, and medical devices in both the pre- and post-market settings.
 <br></br>
